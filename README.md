@@ -71,9 +71,9 @@ These exercises help build a strong foundation before moving into **Flutter deve
 1. Clone this repo from:  
    👉 https://github.com/KAHimel/Ostad_Assignments_App_Dev_with_Flutter_and_AI.git
 
-2. Open terminal in the project folder
-
-3. Run any Dart file using commands below:
+2. Open in any code editor of your choise
+3. Open terminal in the project folder
+4. Run any Dart file using commands below:
 
 To run [Part1](https://github.com/KAHimel/Ostad_Assignments_App_Dev_with_Flutter_and_AI/blob/main/Assignment1/Part1.dart)
 ```bash
