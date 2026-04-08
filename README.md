@@ -1,4 +1,4 @@
-# 📘 Ostad Assignments – App Development with Flutter & AI.<br>(Module 1)
+# 📘 Ostad Assignments – App Development with Flutter & AI.(Module 1) <br>
 
 This repository contains my solutions for **the assignments of Module 1** of the **App Development with Flutter & AI** course by Ostad.
 
